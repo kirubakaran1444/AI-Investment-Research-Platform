@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+secrets/
+
+# Local Runtime Data
+data/investment_research.db
+data/chroma_db/
+data/uploads/
+data/knowledge_graph.json
+*.sqlite
+*.sqlite3
+
+# Generated Vault Notes (keep folder structure & templates)
+Investment-Research-Vault/01-Companies/*.md
+Investment-Research-Vault/03-Research-Reports/*.md
+Investment-Research-Vault/07-Evidence/*.md
+Investment-Research-Vault/08-Events/*.md
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

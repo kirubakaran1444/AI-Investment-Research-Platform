@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "AI Investment Research Synthesis — M1 API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {"method": "GET", "url": "http://127.0.0.1:8000/health"}
+    },
+    {
+      "name": "System Info",
+      "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/v1/system/info"}
+    },
+    {
+      "name": "List Documents",
+      "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/v1/documents"}
+    },
+    {
+      "name": "Research Query (Hybrid RAG)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": "http://127.0.0.1:8000/api/v1/research/query",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"question\": \"What was Meridian Cloud Technologies revenue and operating margin in FY2025?\", \"retrieval_mode\": \"hybrid\", \"top_k\": 5, \"use_llm\": true}"
+        }
+      }
+    },
+    {
+      "name": "Knowledge Graph Contradictions",
+      "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/v1/graph/contradictions"}
+    },
+    {
+      "name": "Obsidian Vault Status",
+      "request": {"method": "GET", "url": "http://127.0.0.1:8000/api/v1/obsidian/status"}
+    }
+  ]
+}

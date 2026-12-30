@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+data/investment_research.db
+data/chroma_db
+data/uploads
+.env
+*.log

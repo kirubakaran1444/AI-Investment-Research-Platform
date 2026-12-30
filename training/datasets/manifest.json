@@ -1,0 +1,24 @@
+{
+  "dataset_version": "1.0.0",
+  "license": "synthetic-demo-mit",
+  "format": "chat_messages_jsonl",
+  "tasks": [
+    "abstention_check",
+    "contradiction_classification",
+    "entity_extraction",
+    "event_extraction",
+    "metric_extraction",
+    "query_classification"
+  ],
+  "counts": {
+    "train": 8,
+    "val": 2,
+    "test": 2,
+    "total": 12
+  },
+  "sha256": {
+    "train": "cd31c0e65d53241f966dae2f63555d714693ae33b085b78d9f855ea7fe5e675d",
+    "val": "dc1d6ba43ef5999a92554544a4ec8366d0a17972fa6fe52cf59f0ee9f6e09c56",
+    "test": "888993b94120f9e21dc0da18a35e94cd6ce605fbe811cb7915878e0eacf3d9b2"
+  }
+}

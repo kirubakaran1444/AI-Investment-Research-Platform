@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+
+    {
+      "name": "1. Start FastAPI Backend",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "investment_research.api.main:app",
+        "--host", "127.0.0.1",
+        "--port", "8000",
+        "--reload"
+      ],
+      "env": {"PYTHONPATH": "${workspaceFolder}/src"},
+      "jinja": true
+    },
+    {
+      "name": "2. Start Streamlit Frontend",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "frontend/app.py", "--server.port", "8501"],
+      "env": {"API_BASE_URL": "http://127.0.0.1:8000"}
+    },
+    {
+      "name": "3. Ingest Sample Financial Data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/ingest_sample_data.py",
+      "env": {"PYTHONPATH": "${workspaceFolder}/src"}
+    }
+  ]
+}

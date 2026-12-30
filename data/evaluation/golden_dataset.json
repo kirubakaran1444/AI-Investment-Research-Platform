@@ -1,0 +1,65 @@
+[
+  {
+    "id": "eval_001",
+    "question": "What was Meridian Cloud Technologies total revenue in FY2025?",
+    "expected_company": "Meridian Cloud Technologies",
+    "expected_period": "FY2025",
+    "expected_terms": ["1,092 million", "30%"],
+    "expected_filename_substrings": ["meridian_cloud_fy2025_annual_report"],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_002",
+    "question": "Who is the CEO and CFO of Meridian Cloud Technologies?",
+    "expected_company": "Meridian Cloud Technologies",
+    "expected_period": "FY2025",
+    "expected_terms": ["Elena Tan", "Marcus Lim"],
+    "expected_filename_substrings": ["meridian_cloud_fy2025_annual_report", "meridian_cloud_fy2024_annual_report"],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_003",
+    "question": "What company did Meridian Cloud Technologies acquire in Q3 FY2025 and for how much?",
+    "expected_company": "Meridian Cloud Technologies",
+    "expected_period": "FY2025",
+    "expected_terms": ["VaultEdge Security", "95 million"],
+    "expected_filename_substrings": ["meridian_cloud_fy2025_annual_report"],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_004",
+    "question": "What was Apex Semiconductors total revenue and operating margin in FY2025?",
+    "expected_company": "Apex Semiconductors",
+    "expected_period": "FY2025",
+    "expected_terms": ["2,480 million", "26.5%"],
+    "expected_filename_substrings": ["apex_semiconductors_q4_fy2025_earnings"],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_005",
+    "question": "What percentage of hardware procurement does Meridian source from Apex Semiconductors in FY2025 vs FY2024?",
+    "expected_company": "Meridian Cloud Technologies",
+    "expected_period": "FY2025",
+    "expected_terms": ["58%", "62%"],
+    "expected_filename_substrings": ["meridian_cloud_fy2025_annual_report", "meridian_cloud_fy2024_annual_report"],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_006",
+    "question": "Are there conflicting preliminary FY2025 operating margin figures for Meridian Cloud Technologies?",
+    "expected_company": "Meridian Cloud Technologies",
+    "expected_period": "FY2025",
+    "expected_terms": ["14.2%", "17.0%"],
+    "expected_filename_substrings": ["meridian_internal_analyst_memo_fy2025"],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_007",
+    "question": "What was Tesla Q4 FY2025 automotive gross margin in Europe?",
+    "expected_company": "",
+    "expected_period": "",
+    "expected_terms": [],
+    "expected_filename_substrings": [],
+    "should_abstain": true
+  }
+]

@@ -1,0 +1,221 @@
+{
+  "timestamp": "2026-12-28T03:35:10.452712+00:00",
+  "dataset": "data\\evaluation\\golden_dataset.json",
+  "case_count": 7,
+  "top_k": 8,
+  "modes": {
+    "dense": {
+      "precision_at_k": 0.375,
+      "recall_at_k": 1.0,
+      "mrr": 0.7778,
+      "ndcg_at_k": 0.7607,
+      "term_coverage": 0.8333,
+      "abstention_accuracy": 1.0,
+      "avg_latency_ms": 31.94,
+      "cases": [
+        {
+          "id": "eval_001",
+          "precision_at_k": 0.375,
+          "recall_at_k": 1.0,
+          "mrr": 0.1667,
+          "ndcg_at_k": 0.4716,
+          "term_coverage": 1.0,
+          "latency_ms": 22.16
+        },
+        {
+          "id": "eval_002",
+          "precision_at_k": 0.5,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9439,
+          "term_coverage": 1.0,
+          "latency_ms": 27.04
+        },
+        {
+          "id": "eval_003",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6509,
+          "term_coverage": 0.0,
+          "latency_ms": 24.2
+        },
+        {
+          "id": "eval_004",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8175,
+          "term_coverage": 1.0,
+          "latency_ms": 34.11
+        },
+        {
+          "id": "eval_005",
+          "precision_at_k": 0.625,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8738,
+          "term_coverage": 1.0,
+          "latency_ms": 17.52
+        },
+        {
+          "id": "eval_006",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8066,
+          "term_coverage": 1.0,
+          "latency_ms": 52.0
+        },
+        {
+          "id": "eval_007",
+          "should_abstain": true,
+          "abstain_pass": true,
+          "latency_ms": 46.54
+        }
+      ]
+    },
+    "sparse": {
+      "precision_at_k": 0.375,
+      "recall_at_k": 1.0,
+      "mrr": 0.8889,
+      "ndcg_at_k": 0.8338,
+      "term_coverage": 1.0,
+      "abstention_accuracy": 1.0,
+      "avg_latency_ms": 29.33,
+      "cases": [
+        {
+          "id": "eval_001",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 0.3333,
+          "ndcg_at_k": 0.5438,
+          "term_coverage": 1.0,
+          "latency_ms": 19.13
+        },
+        {
+          "id": "eval_002",
+          "precision_at_k": 0.625,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "term_coverage": 1.0,
+          "latency_ms": 13.41
+        },
+        {
+          "id": "eval_003",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9197,
+          "term_coverage": 1.0,
+          "latency_ms": 69.03
+        },
+        {
+          "id": "eval_004",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8175,
+          "term_coverage": 1.0,
+          "latency_ms": 46.51
+        },
+        {
+          "id": "eval_005",
+          "precision_at_k": 0.625,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9044,
+          "term_coverage": 1.0,
+          "latency_ms": 19.78
+        },
+        {
+          "id": "eval_006",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8175,
+          "term_coverage": 1.0,
+          "latency_ms": 18.61
+        },
+        {
+          "id": "eval_007",
+          "should_abstain": true,
+          "abstain_pass": true,
+          "latency_ms": 18.86
+        }
+      ]
+    },
+    "hybrid": {
+      "precision_at_k": 0.375,
+      "recall_at_k": 1.0,
+      "mrr": 0.7833,
+      "ndcg_at_k": 0.8003,
+      "term_coverage": 1.0,
+      "abstention_accuracy": 1.0,
+      "avg_latency_ms": 21.75,
+      "cases": [
+        {
+          "id": "eval_001",
+          "precision_at_k": 0.375,
+          "recall_at_k": 1.0,
+          "mrr": 0.2,
+          "ndcg_at_k": 0.486,
+          "term_coverage": 1.0,
+          "latency_ms": 20.05
+        },
+        {
+          "id": "eval_002",
+          "precision_at_k": 0.625,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.967,
+          "term_coverage": 1.0,
+          "latency_ms": 29.86
+        },
+        {
+          "id": "eval_003",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6241,
+          "term_coverage": 1.0,
+          "latency_ms": 17.44
+        },
+        {
+          "id": "eval_004",
+          "precision_at_k": 0.125,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "term_coverage": 1.0,
+          "latency_ms": 24.0
+        },
+        {
+          "id": "eval_005",
+          "precision_at_k": 0.625,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9182,
+          "term_coverage": 1.0,
+          "latency_ms": 21.67
+        },
+        {
+          "id": "eval_006",
+          "precision_at_k": 0.25,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8066,
+          "term_coverage": 1.0,
+          "latency_ms": 17.93
+        },
+        {
+          "id": "eval_007",
+          "should_abstain": true,
+          "abstain_pass": true,
+          "latency_ms": 21.32
+        }
+      ]
+    }
+  }
+}

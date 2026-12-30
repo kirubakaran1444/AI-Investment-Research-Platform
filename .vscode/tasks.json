@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup Environment & Sample Data (Windows)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start Full App (FastAPI + Streamlit)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts/start.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "Prepare Fine-Tuning Dataset (CPU-safe)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe training/scripts/prepare_dataset.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Pytest Suite",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe -m pytest",
+      "problemMatcher": []
+    },
+    {
+      "label": "Health Check (API + Ollama)",
+      "type": "shell",
+      "command": "powershell -ExecutionPolicy Bypass -File scripts/health_check.ps1",
+      "problemMatcher": []
+    }
+  ]
+}

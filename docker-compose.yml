@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    container_name: airs-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - API_HOST=0.0.0.0
+    volumes:
+      - ./data:/app/data
+      - ./Investment-Research-Vault:/app/Investment-Research-Vault
+
+  frontend:
+    build: .
+    container_name: airs-frontend
+    command: ["streamlit", "run", "frontend/app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://api:8000
+    depends_on:
+      - api
